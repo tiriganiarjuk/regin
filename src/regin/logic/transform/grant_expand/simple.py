@@ -25,13 +25,13 @@ from regin.structure.gen.schema.agent_anthropic_render import (
     ToolPathEntry,
     ToolPathEntries,
 )
-from regin.structure.gen.schema.agent_universal_render import PathExistsAbsolute
+from regin.structure.gen.schema.agent_universal_render import PathAbsolute as RenderPathAbsolute
 from regin.structure.model.grant_entries import GrantEntries
 
 from regin.logic.transform.grant_expand.primitive import by_command_name, by_tool_name
 
 
-def extract_paths(typed_paths: list[PathExistsAbsolute]) -> list[str]:
+def extract_paths(typed_paths: list[RenderPathAbsolute]) -> list[str]:
     """Extract raw path strings from a typed path list."""
     return [path.root for path in typed_paths]
 
